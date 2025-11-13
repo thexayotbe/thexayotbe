@@ -3,10 +3,10 @@
 
 <hr/>
 
-🌱 I’m currently learning **Three.JS, Nest.JS** <br/>
-💬 Ask me about **React, NextJS, TypeScript** <br/>
+🌱 I’m currently learning **Cybersecurity** <br/>
+💬 Ask me about **React, NextJS, Nest.JS TypeScript** <br/>
 📫 How to reach me: [Gmail](xayotbeklive@gmail.com)  <br/>
-⚡ Toolbox : React.JS, Next.JS, Tailwind, Redux, Nest.JS,  <br/>
+⚡ Toolbox : React.JS, Next.JS, Tailwind, Node.Js, GRPC, Nest.JS,  <br/>
 📅 My Website : *Soon...* <br/>
 
 📌 My Profiles:
