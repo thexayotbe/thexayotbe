@@ -7,7 +7,6 @@
 💬 Ask me about **React, NextJS, Nest.JS TypeScript** <br/>
 📫 How to reach me: [Gmail](xayotbeklive@gmail.com)  <br/>
 ⚡ Toolbox : React.JS, Next.JS, Tailwind, Node.Js, GRPC, Nest.JS,  <br/>
-📅 My Website : *Soon...* <br/>
 
 📌 My Profiles:
  - [Letcode](https://leetcode.com/u/1the_xayotbe_/)
